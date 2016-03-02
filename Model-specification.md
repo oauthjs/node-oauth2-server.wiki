@@ -1,8 +1,6 @@
-# Model specification
+This module requires a model object through which some aspects of storage, retrieval and custom validation are abstracted.
 
-  This module requires a model object through which some aspects of storage, retrieval and custom validation are abstracted.
-
-  Each method implemented by the model object supports *ES6 generators*, *async/await* (using _[babel](https://babeljs.io)_), *node-style* callbacks and *promises*.
+Each method implemented by the model object supports *ES6 generators*, *async/await* (using _[babel](https://babeljs.io)_), *node-style* callbacks and *promises*.
 
 ```js
 var model = {
