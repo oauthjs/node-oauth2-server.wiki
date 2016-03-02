@@ -1,6 +1,4 @@
-# Migrating from 2.x to 3.x
-
-  This module is now promise-based but allows for *ES6 generators*, *async/await* (using _[babel](https://babeljs.io)_), *node-style* callbacks and *promises* in your model.
+This module is now promise-based but allows for *ES6 generators*, *async/await* (using _[babel](https://babeljs.io)_), *node-style* callbacks and *promises* in your model.
 
 ## Middlewares
 
