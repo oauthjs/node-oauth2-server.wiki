@@ -1,6 +1,4 @@
-# Server options
-
-  The `options` object must contain, at the very least, a `model` that implements the [model specification][wiki-model-specification].
+The `options` object must contain, at the very least, a `model` that implements the [model specification][wiki-model-specification].
 
 ```js
 var options = { model: model };
