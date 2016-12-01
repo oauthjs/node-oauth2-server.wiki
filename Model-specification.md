@@ -34,7 +34,7 @@ var model = {
 };
 
 var options = { model: model };
-var OAuth2Server = new require('node-oauth2-server');
+var OAuth2Server = require('node-oauth2-server');
 var oauth = new OAuth2Server(options);
 ```
 
