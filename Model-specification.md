@@ -34,7 +34,8 @@ var model = {
 };
 
 var options = { model: model };
-var oauth = new require('oauth2-server')(options);
+var OAuth2Server = new require('node-oauth2-server');
+var oauth = new OAuth2Server(options);
 ```
 
 ## Authorization Code grant
