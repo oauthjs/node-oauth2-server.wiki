@@ -1,1 +1,1 @@
-Welcome to the node-oauth2-server wiki!
+[Documentation](https://oauth2-server.readthedocs.io) is hosted on Read the Docs.
